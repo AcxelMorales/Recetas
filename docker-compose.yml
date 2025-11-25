@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  recetas:
+    build: .
+    container_name: recetas_app
+    stdin_open: true      # Permite entrada interactiva
+    tty: true             # Mantiene la consola activa
+    volumes:
+      # Ruta absoluta en tu Mac → ruta dentro del contenedor
+      - /Users/acxelmorales/Recetas:/root/Recetas
